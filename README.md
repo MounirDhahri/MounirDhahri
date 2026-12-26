@@ -11,9 +11,4 @@ I'm from Tunisia and I work at [Artsy](https://github.com/artsy). I started as a
 - [Artsy Mobile 2025 Wrapped](https://mounirdhahri.github.io/blog/artsy-mobile-2025-wrapped/) (Jan 9, 2026)
 <!-- posts:end -->
 
-## Projects
-
-- [Fleets](https://github.com/artsy/fleets): roll out the same change across many repos, with scripts or agents.
-- [Versions atlas](https://github.com/MounirDhahri/versions-atlas): a VS Code extension that shows a dependency's version across your projects.
-
 [Blog](https://mounirdhahri.github.io/blog) · [Projects](https://mounirdhahri.github.io/projects) · [What I use](https://mounirdhahri.github.io/uses)
