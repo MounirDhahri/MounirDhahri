@@ -3,7 +3,6 @@
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
-from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 FEED = "https://mounirdhahri.github.io/rss.xml"
@@ -15,10 +14,7 @@ with urllib.request.urlopen(FEED, timeout=30) as response:
 if not items:
     raise SystemExit("The feed has no posts; leaving the README alone.")
 
-lines = []
-for item in items[:LIMIT]:
-    date = parsedate_to_datetime(item.findtext("pubDate"))
-    lines.append(f"- [{item.findtext('title')}]({item.findtext('link')}) ({date:%b} {date.day}, {date.year})")
+lines = [f"- [{item.findtext('title')}]({item.findtext('link')})" for item in items[:LIMIT]]
 
 readme = Path(__file__).with_name("README.md")
 block = "<!-- posts:start -->\n" + "\n".join(lines) + "\n<!-- posts:end -->"

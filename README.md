@@ -5,10 +5,10 @@ I'm from Tunisia and I work at [Artsy](https://github.com/artsy). I started as a
 ## Latest posts
 
 <!-- posts:start -->
-- [How We Run AI Code Reviews at Artsy, and How We Keep Improving Them](https://mounirdhahri.github.io/blog/how-we-run-ai-code-reviews-at-artsy/) (Dec 23, 2026)
-- [Making Image Processing Faster: Compounding Small Wins with AI](https://mounirdhahri.github.io/blog/making-image-processing-faster/) (Dec 21, 2026)
-- [Going All In on AI Agents for Five Weeks: What I Learned](https://mounirdhahri.github.io/blog/city-guide-ai-agents/) (Oct 25, 2026)
-- [Artsy Mobile 2025 Wrapped](https://mounirdhahri.github.io/blog/artsy-mobile-2025-wrapped/) (Jan 9, 2026)
+- [How We Run AI Code Reviews at Artsy, and How We Keep Improving Them](https://mounirdhahri.github.io/blog/how-we-run-ai-code-reviews-at-artsy/)
+- [Making Image Processing Faster: Compounding Small Wins with AI](https://mounirdhahri.github.io/blog/making-image-processing-faster/)
+- [Going All In on AI Agents for Five Weeks: What I Learned](https://mounirdhahri.github.io/blog/city-guide-ai-agents/)
+- [Artsy Mobile 2025 Wrapped](https://mounirdhahri.github.io/blog/artsy-mobile-2025-wrapped/)
 <!-- posts:end -->
 
 [Blog](https://mounirdhahri.github.io/blog) · [What I use](https://mounirdhahri.github.io/uses)
