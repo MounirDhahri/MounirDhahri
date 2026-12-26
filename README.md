@@ -11,4 +11,4 @@ I'm from Tunisia and I work at [Artsy](https://github.com/artsy). I started as a
 - [Artsy Mobile 2025 Wrapped](https://mounirdhahri.github.io/blog/artsy-mobile-2025-wrapped/) (Jan 9, 2026)
 <!-- posts:end -->
 
-[Blog](https://mounirdhahri.github.io/blog) · [Projects](https://mounirdhahri.github.io/projects) · [What I use](https://mounirdhahri.github.io/uses)
+[Blog](https://mounirdhahri.github.io/blog) · [What I use](https://mounirdhahri.github.io/uses)
