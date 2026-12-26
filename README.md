@@ -1,6 +1,6 @@
 # Hi, I'm Mounir.
 
-I'm from Tunisia and I work at [Artsy](https://github.com/artsy). I started as a mobile engineer, went full stack, and these days no title quite fits. I like building things efficiently, helping others do the same, and moving between teams to wherever I'm useful.
+I'm from Tunisia and I'm a Staff Engineer at [Artsy](https://github.com/artsy). I started as a mobile engineer, went full stack, and these days no title quite fits. I like building things efficiently, helping others do the same, and moving between teams to wherever I'm useful.
 
 ## Latest posts
 
