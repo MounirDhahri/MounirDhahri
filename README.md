@@ -5,6 +5,7 @@ I'm from Tunisia and I'm a Staff Engineer at [Artsy](https://github.com/artsy). 
 ## Latest posts
 
 <!-- posts:start -->
+- [Getting CI Under 2 Minutes: Compounding Small Wins with AI](https://mounirdhahri.github.io/blog/getting-ci-under-2-minutes/)
 - [How We Run AI Code Reviews at Artsy, and How We Keep Improving Them](https://mounirdhahri.github.io/blog/how-we-run-ai-code-reviews-at-artsy/)
 - [Making Image Processing Faster: Compounding Small Wins with AI](https://mounirdhahri.github.io/blog/making-image-processing-faster/)
 - [Going All In on AI Agents for Five Weeks: What I Learned](https://mounirdhahri.github.io/blog/city-guide-ai-agents/)
